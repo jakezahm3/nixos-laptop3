@@ -116,7 +116,7 @@ in {
   programs.umbriel.enable = false;
   services.displayManager = {
     enable = true;
-    defaultSession = "umbriel";
+    defaultSession = "plasma";
     autoLogin = {
       enable = true;
       user = "jzahm";
