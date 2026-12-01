@@ -113,7 +113,7 @@ in {
     ];
   };
 
-  programs.umbriel.enable = true;
+  programs.umbriel.enable = false;
   services.displayManager = {
     enable = true;
     defaultSession = "umbriel";
