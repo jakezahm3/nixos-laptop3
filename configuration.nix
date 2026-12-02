@@ -276,6 +276,8 @@ in {
     ];
   };
 
+  services.flatpak.enable = true;
+
   networking.nftables.enable = true;
   networking.useNetworkd = true;
   networking.firewall = {
