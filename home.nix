@@ -143,6 +143,7 @@ in {
         pyls-spyder
       ])))
     cargo
+    pymol
     picocom
     terraform
     rustc
