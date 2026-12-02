@@ -320,6 +320,7 @@ in {
 
   environment.systemPackages = with pkgs; [
     uv
+    distrobox
     pkg-config
     hdparm
     exfat
