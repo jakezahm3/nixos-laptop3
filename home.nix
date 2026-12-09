@@ -143,6 +143,7 @@ in {
         pyls-spyder
       ])))
     cargo
+    mockoon
     pymol
     picocom
     terraform
