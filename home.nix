@@ -144,6 +144,7 @@ in {
       ])))
     cargo
     mockoon
+    mosquitto
     pymol
     picocom
     terraform
