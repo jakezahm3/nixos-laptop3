@@ -146,6 +146,7 @@ in {
     mockoon
     mosquitto
     scrcpy
+    python313Packages.firetv
     pymol
     picocom
     terraform
