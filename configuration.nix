@@ -183,8 +183,8 @@ in {
   #   background = /home/jzahm/.local/share/backgrounds/Nambung-National-Park-Australian-The-Desert-Pinakles-Milky-Way-Wallpaper-Hd-1920x1080.jpg;
   # };
 
-  virtualisation.docker.enable = false;
-  virtualisation.podman.enable = true;
+  virtualisation.docker.enable = true;
+  virtualisation.podman.enable = false;
 
   # Configure keymap in X11
   services.xserver.xkb = {
