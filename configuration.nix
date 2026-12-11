@@ -203,6 +203,8 @@ in {
     pulse.enable = true;
   };
 
+  hardware.enableAllFirmware = true;
+
   programs.bash = {
     enable = true;
     completion.enable = true;
