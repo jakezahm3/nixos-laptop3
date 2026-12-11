@@ -195,23 +195,12 @@ in {
   # Enable CUPS to print documents.
 
   services.pipewire.socketActivation = true;
-  services.pulseaudio.enable = false;
   security.rtkit.enable = true;
   services.pipewire = {
     enable = true;
     alsa.enable = true;
     alsa.support32Bit = true;
     pulse.enable = true;
-    jack.enable = false;
-    extraConfig.pipewire = {
-      "98-crackling-fix" = {
-        "context.properties" = {
-          "default.clock.quantum" = 1024;
-          "default.clock.min-quantum" = 1024;
-          "default.clock.max-quantum" = 8192;
-        };
-      };
-    };
   };
 
   programs.bash = {
