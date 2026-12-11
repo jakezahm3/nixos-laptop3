@@ -194,14 +194,15 @@ in {
 
   # Enable CUPS to print documents.
 
-  services.pipewire.socketActivation = true;
   security.rtkit.enable = true;
   services.pipewire = {
-    enable = true;
+    enable = false;
     alsa.enable = true;
     alsa.support32Bit = true;
     pulse.enable = true;
   };
+
+  services.pulseaudio.enable = true;
 
   hardware.enableAllFirmware = true;
   boot.extraModprobeConfig = "options snd-intel-dspcfg dsp_driver=1";
