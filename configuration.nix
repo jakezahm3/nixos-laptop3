@@ -204,7 +204,7 @@ in {
   };
 
   hardware.enableAllFirmware = true;
-  boot.extraModprobeConfig = "options snd-intel-dspcfg dsp_driver=1"
+  boot.extraModprobeConfig = "options snd-intel-dspcfg dsp_driver=1";
 
   programs.bash = {
     enable = true;
