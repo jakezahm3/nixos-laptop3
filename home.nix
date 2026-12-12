@@ -147,6 +147,7 @@ in {
     mosquitto
     scrcpy
     python313Packages.firetv
+    unzip
     pymol
     picocom
     terraform
