@@ -205,14 +205,15 @@ in {
     yt-dlp
     psst
     speedtest-cli
-    (mailspring.overrideAttrs (oldAttrs: {
-      postFixup =
-        (oldAttrs.postFixup or "")
-        + ''
-          wrapProgram $out/bin/mailspring \
-            --add-flags "--password-store=\"gnome-libsecret\""
-        '';
-    }))
+    (symlinkJoin {
+      name = "mailspring";
+      paths = [mailspring];
+      nativeBuildInputs = [makeWrapper];
+      postBuild = ''
+        wrapProgram $out/bin/mailspring \
+          --add-flags "--password-store=kwallet6"
+      '';
+    })
   ];
 
   i18n.glibcLocales = pkgs.glibcLocales.override {
