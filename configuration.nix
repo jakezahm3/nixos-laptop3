@@ -356,6 +356,7 @@ in {
     arch-install-scripts
     tomb
     cryptsetup
+    seahorse
   ];
 
   programs.wireshark = {
