@@ -357,6 +357,7 @@ in {
     tomb
     cryptsetup
     seahorse
+    gnome-keyring
   ];
 
   programs.wireshark = {
