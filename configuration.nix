@@ -254,9 +254,11 @@ in {
   };
 
   programs.seahorse.enable = true;
-  services.gnome.gnome-keyring.enable = true;
-  security.pam.services.greetd.enableGnomeKeyring = true;
-  security.pam.services.login.enableGnomeKeyring = true;
+  services.gnome.gnome-keyring.enable = false;
+  security.pam.services.greetd.enableGnomeKeyring = false;
+  security.pam.services.login.enableGnomeKeyring = false;
+  security.pam.services.greetd.kwallet.enable = true;
+  security.pam.services.login.kwallet.enable = true;
 
   programs.google-chrome.enable = true;
 
