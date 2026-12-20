@@ -118,7 +118,7 @@ in {
     enable = true;
     defaultSession = "plasma";
     autoLogin = {
-      enable = true;
+      enable = false;
       user = "jzahm";
     };
     noctalia-greeter = {
