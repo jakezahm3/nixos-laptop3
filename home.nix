@@ -65,6 +65,10 @@ in {
   ];
 
   xdg.configFile = {
+    "kwalletrc".text = ''
+      [org.freedesktop.secrets]
+      apiEnabled=false
+    '';
     "Code/User/settings.json".source = live "settings.json";
     "nvim".source = live "nvim";
     "ghostty/config.ghostty".source = live "config.ghostty";
@@ -211,7 +215,7 @@ in {
       nativeBuildInputs = [makeWrapper];
       postBuild = ''
         wrapProgram $out/bin/mailspring \
-          --add-flags "--password-store=kwallet6"
+          --add-flags "--password-store=gnome-libsecret"
       '';
     })
   ];
