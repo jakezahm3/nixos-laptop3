@@ -358,7 +358,8 @@ in {
     cryptsetup
     seahorse
     gnome-keyring
-    kwalletmanager
+    kdePackages.kwalletmanager
+    kdePackages.kwallet
   ];
 
   programs.wireshark = {
