@@ -204,7 +204,6 @@ in {
     jq
     nix-search-tv
     fzf
-    pywalfox-native
     tmuxp
     yt-dlp
     psst
